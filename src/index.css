@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Task Tracker Design System - Blue/White/Gray Minimal Theme */
+
+@layer base {
+  :root {
+    /* Base colors - clean whites and grays */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 27%;
+    
+    /* Surface colors */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+    --surface: 220 14% 96%;
+    --surface-elevated: 0 0% 100%;
+    
+    /* Primary blue theme */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-muted: 221 83% 53% / 0.1;
+    --primary-hover: 221 83% 45%;
+    
+    /* Secondary grays */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 215 25% 27%;
+    --secondary-hover: 220 14% 91%;
+    
+    /* Status colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --success-muted: 142 76% 36% / 0.1;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-muted: 38 92% 50% / 0.1;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-muted: 0 84% 60% / 0.1;
+    
+    /* Text hierarchy */
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
+    --subtle: 215 20% 65%;
+    
+    /* Interactive elements */
+    --accent: 221 83% 53% / 0.1;
+    --accent-foreground: 221 83% 53%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 221 83% 53%;
+    
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+    
+    /* Category colors */
+    --category-work: 221 83% 53%;
+    --category-personal: 267 84% 81%;
+    --category-study: 142 76% 36%;
+    
+    /* Priority colors */
+    --priority-high: 0 84% 60%;
+    --priority-medium: 38 92% 50%;
+    --priority-low: 142 76% 36%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(221 83% 53%), hsl(221 83% 45%));
+    --gradient-surface: linear-gradient(180deg, hsl(220 14% 96%), hsl(220 13% 91%));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 43% 11% / 0.05);
+    --shadow: 0 1px 3px 0 hsl(220 43% 11% / 0.1), 0 1px 2px -1px hsl(220 43% 11% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(220 43% 11% / 0.1), 0 2px 4px -2px hsl(220 43% 11% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(220 43% 11% / 0.1), 0 4px 6px -4px hsl(220 43% 11% / 0.1);
+    
+    /* Animations */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base colors - dark theme */
+    --background: 215 28% 17%;
+    --foreground: 210 20% 98%;
+    
+    /* Surface colors */
+    --card: 215 28% 17%;
+    --card-foreground: 210 20% 98%;
+    --surface: 215 25% 27%;
+    --surface-elevated: 215 28% 17%;
+    
+    /* Primary blue theme - adjusted for dark */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-muted: 221 83% 53% / 0.2;
+    --primary-hover: 221 83% 60%;
+    
+    /* Secondary grays - dark */
+    --secondary: 215 25% 27%;
+    --secondary-foreground: 210 20% 98%;
+    --secondary-hover: 215 25% 32%;
+    
+    /* Status colors - adjusted */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --destructive: 0 84% 60%;
+    
+    /* Text hierarchy */
+    --muted: 215 25% 27%;
+    --muted-foreground: 215 16% 65%;
+    --subtle: 215 20% 65%;
+    
+    /* Interactive elements */
+    --accent: 221 83% 53% / 0.2;
+    --accent-foreground: 221 83% 53%;
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 221 83% 53%;
+    
+    /* Popover */
+    --popover: 215 28% 17%;
+    --popover-foreground: 210 20% 98%;
+    
+    /* Sidebar colors for dark mode */
+    --sidebar-background: 215 28% 17%;
+    --sidebar-foreground: 210 20% 98%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 27%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 215 25% 27%;
+    --sidebar-ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
